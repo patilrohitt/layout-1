@@ -1,0 +1,231 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+.container{
+    width: 80%;
+    min-height: 800px;
+    border: 2px solid #000;
+    margin: auto;
+    background-color: grey;
+}
+.container p{
+    text-align: center;
+}
+.container .header{
+    width: 98%;
+    min-height: 80px;
+    border: 1px solid #000;
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: lightgray;
+    margin-top: 10px;
+}
+.header p{
+    text-align: center;
+    margin-top: 5px;
+}
+.header .nav{
+    width: 98%;
+    height: 30px;
+    border: 1px solid #000;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 12px;
+    background-color: white;
+}     
+.nav p{
+    text-align: center;
+    margin-top: 5px;
+}
+/*=========left section==============*/
+.container .section-section{
+    width: 98%;
+    min-height: 600px;
+    /* border: 1px solid #070606; */
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.section-section .section1{
+    width: 29%;
+    min-height: 600px;
+    border: 1px solid #090909;
+}
+.section-section .section2{
+    width: 70%;
+    min-height: 600px;
+    border: 1px solid #070707;
+}
+.section1{
+    float: left;
+    text-align: center;
+    background-color: lightgray;
+   
+}
+.section2{
+    float: right;
+    text-align: center;
+    background-color: lightgray;
+}
+.section1 .header-1{
+    width: 95%;
+    height: 60px;
+    border: 1px solid #000;
+    margin-left: 10px;
+    margin-top: 10px;
+    background-color: white;
+     margin-right: 10px;
+}
+.header-1 p{
+    text-align: center;
+    margin-top: 15px;
+}
+.section1 .nav{
+    width: 95%;
+    min-height: 400px;
+    border: 1px solid #000;
+    margin-left: 10px;
+    margin-top: 10px;
+    background-color: white;
+    
+}
+.nav p{
+    text-align: center;
+    margin-top: 5px;
+}
+.section1 .footer{
+    width: 95%;
+    height: 60px;
+    border: 1px solid #000;
+    margin-left: 10px;
+    margin-top: 10px;
+    background-color: white;
+    margin-bottom: 10px;
+}
+.footer p{
+    margin-top: 20px;
+}
+/*===============Rigth section================*/
+.section2 .header-2{
+    width: 95%;
+    height: 40px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+}
+.section2 .Article{
+    width: 95%;
+    min-height: 200px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.Article .A-header{
+    width: 95%;
+    height: 30px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+}
+.Article .p1{
+    width: 95%;
+    height: 30px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+}
+.Article .p2{
+    width: 95%;
+    height: 30px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+}
+.Article .A-footer{
+    width: 95%;
+    height: 30px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+}
+.section2 .Article-2{
+    width: 95%;
+    min-height: 200px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.Article-2 .A2-header2{
+    width: 95%;
+    height: 30px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+}
+
+.Article-2 .Article-main{
+    width: 95%;
+    min-height: 100px;
+    /* border: 1px solid #ea0f0f; */
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    
+}
+.Article-main .article-p{
+     width: 70%;
+    height: 100px;
+    border: 1px solid #000;
+    float: left;
+     background-color: white;
+    
+}
+.Article-main .aside{
+     width: 29%;
+    height: 100px;
+    border: 1px solid #000;
+    float: right;
+     background-color: white;
+}
+
+.Article-2 .A-footer{
+    width: 95%;
+    height: 30px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+    margin-bottom: 10px;
+}
+
+.section2 .footer-2{
+    width: 95%;
+    height: 40px;
+    border: 1px solid #000;
+    margin-top: 10px;
+    margin-left: 20px;
+    background-color: white;
+}
+.container .main-footer{
+   width: 98%;
+   height: 50px;
+   border: 1px solid #000;
+   margin-left: 10px;
+   background-color: lightgrey;
+   margin-top: 10px;
+}
+.main-footer p{
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+
